@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+screen_rag.db
+screen_rag.db-shm
+screen_rag.db-wal
+qdrant_data/
+qdrant_storage/
+bin/
+data/

@@ -1,0 +1,8 @@
+mss
+Pillow
+imagehash
+rapidocr-onnxruntime
+fastembed
+qdrant-client
+requests
+pygetwindow
